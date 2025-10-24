@@ -1,0 +1,2 @@
+# minego
+SOLOMINEGO
